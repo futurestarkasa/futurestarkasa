@@ -1,7 +1,9 @@
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/5bb379b8-fddb-42ac-9174-9f55264e26f8" />
 <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/b2770229-28bd-4c48-bde7-988c1471fda1" />
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/8893d519-c89a-4078-909e-8f2b7fe5487b" />
-<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/4a3aa748-2e07-4cac-994f-a506413e91d1" />
+<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/420afff0-5fa1-49d5-bf84-e688c846ea4a" />
 <p align="left"> ⭒﹒﹒⭒﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒BEHOLD! The future world's greatest STAR!﹒⭒﹒⭒﹒ ﹒⭒﹒⭒﹒﹒⭒﹒⭒ </p>
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/420afff0-5fa1-49d5-bf84-e688c846ea4a" />
+<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/8893d519-c89a-4078-909e-8f2b7fe5487b" />
 <img width="736" height="630" alt="image" src="https://github.com/user-attachments/assets/84fda472-90f5-4290-aaf9-165a5a1299f2" />
+<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/5bb379b8-fddb-42ac-9174-9f55264e26f8" />
