@@ -1,1 +1,1 @@
-# -https://cdn.discordapp.com/attachments/1012236871121784844/1580717431377109144/Untitled282_20261211061854.png?ex=6b1dced3&is=6b1c7d53&hm=da34d0d182a846178bcd95037e0d6b79f68108cf4fe98629ff6b80483ff419c9&
+![Uploading image.png…]()
