@@ -4,5 +4,4 @@
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/4a3aa748-2e07-4cac-994f-a506413e91d1" />
 <p align="left"> ﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒BEHOLD! The future world's greatest STAR!﹒⭒﹒⭒﹒ ﹒⭒﹒⭒﹒﹒⭒﹒⭒﹒⭒﹒﹒ </p>
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/420afff0-5fa1-49d5-bf84-e688c846ea4a" />
-<p align="left" $${\color{#FFBB00}>✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦ ✦ ✦  ✦ ✦  ✦ ✦  ✦ ✦   </p>
 <img width="736" height="630" alt="image" src="https://github.com/user-attachments/assets/84fda472-90f5-4290-aaf9-165a5a1299f2" />
