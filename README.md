@@ -9,3 +9,6 @@
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/8893d519-c89a-4078-909e-8f2b7fe5487b" />
 <img width="736" height="630" alt="image" src="https://github.com/user-attachments/assets/84fda472-90f5-4290-aaf9-165a5a1299f2" />
 <img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/5bb379b8-fddb-42ac-9174-9f55264e26f8" />
+<p align="center"> 𓎢𓎠𓎟𓎠𓎡 </p>
+<p align="center"> PONY☆TOWN'S </p>
+<p align="center"> TSUKASA★TENMA! </p>
