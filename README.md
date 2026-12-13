@@ -1,12 +1,11 @@
 <img width="640" height="102" alt="image" src="https://github.com/user-attachments/assets/2a862285-4250-4f5f-830d-dfe7f66b63cc" />
 <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/11d20c8e-beb7-4328-b33f-84d66182b063" />
-<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/5bb379b8-fddb-42ac-9174-9f55264e26f8" />
-<p align="center"> ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ </p>
+<img width="768" height="52" alt="image" src="https://github.com/user-attachments/assets/300d1a55-424f-4424-b7ef-d6f96b9c9002" />
+<p align="center"> . ܁₊ ⊹ . ܁ ⟡ ܁ . ⊹ ₊ ܁. </p>
 <p align="center"> BEHOLD! The future world's greatest STAR! </p>
-<p align="center"> ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ </p>
-<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/420afff0-5fa1-49d5-bf84-e688c846ea4a" />
-<img width="736" height="32" alt="image" src="https://github.com/user-attachments/assets/8893d519-c89a-4078-909e-8f2b7fe5487b" />
-<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/ab5f9d05-8009-4238-80cc-bbac0885d45f" />
+<p align="center"> . ܁₊ ⊹ . ܁ ⟡ ܁ . ⊹ ₊ ܁. </p>
+<img width="768" height="52" alt="image" src="https://github.com/user-attachments/assets/98d439cc-510a-4953-8b93-27273f49cbb2" />
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/3d192525-352b-4f5e-8122-ba59ec68d9c1" />
 <p align="center"> 𓎢𓎠𓎟𓎠𓎡 </p>
 <p align="center"> PONY☆TOWN'S </p>
 <p align="center"> TSUKASA★TENMA! </p>
