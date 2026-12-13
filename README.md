@@ -12,3 +12,5 @@
 <p align="center"> 𓎢𓎠𓎟𓎠𓎡 </p>
 <p align="center"> PONY☆TOWN'S </p>
 <p align="center"> TSUKASA★TENMA! </p>
+<img width="720" height="202" alt="image" src="https://github.com/user-attachments/assets/fccaf83b-cddb-4898-89e9-330bd3edcf91" />
+<p align="center"> ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ </p>
