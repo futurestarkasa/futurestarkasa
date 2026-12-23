@@ -4,8 +4,6 @@
 <p align="center"> 𓎢𓎠 . ܁₊ ⊹ . ܁ ⟡ ܁ . ⊹ ₊ ܁. 𓎠𓎡 </p>
 <p align="center"> 𝗕EH𝑂LD! 𝑇hᥱ fᥙ𝘁ᥙrᥱ w𝐨rld's grᥱαtᥱ𝒔t 𝘚T𝗔R! </p>
 <p align="center"> 𓎢𓎠 . ܁₊ ⊹ . ܁ ⟡ ܁ . ⊹ ₊ ܁. 𓎠𓎡 </p>
-<img width="768" height="52" alt="image" src="https://github.com/user-attachments/assets/98d439cc-510a-4953-8b93-27273f49cbb2" />
-<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/3d192525-352b-4f5e-8122-ba59ec68d9c1" />
 <p align="center"> 𓎢𓎠𓎟𓎠𓎡 </p>
 <p align="center"> P𝗢NY☆T𝗢WN'𝑆 </p>
 <p align="center"> 𝐓S𝘜K𝗔SA★TE𝑁M𝗔! </p>
