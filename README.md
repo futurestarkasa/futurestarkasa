@@ -8,16 +8,20 @@
     <td align="center">
       miko　ᵒᵘ　kasa　♡
 <p align="center"> ℒ𖹭𝑣e　𓏵‧　(♡ˊ͈ ꒳ ˋ͈)
+    <p align="center">
+  <img src="https://img.shields.io/badge/This_man_is_destined_to_be_a_star!-F7E7D4?style=flat&labelColor=0D1117">
+</p>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul6zscipkfoeivjfjj6xh2zpiy&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=fff0d1&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul6zscipkfoeivjfjj6xh2zpiy&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=F7CACA&bar_color_cover=false">
   </a>
 </p>
 </a>
   </tr>
 </table>
-<p align="center">  <img width="830" height="230" alt="image" src="https://github.com/user-attachments/assets/57a70499-5e30-4442-b4ba-5538e088f27d" />
-<p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=3000&pause=1000&color=F7CACA&center=true&vCenter=true&random=true&width=435&lines=Ponytown's+Tsukasa+Tenma" alt="Typing SVG" /></a>
+<p align="center">  
+    <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=3000&pause=1000&color=F7E7D4&center=true&vCenter=true&random=true&width=435&lines=Ponytown's+Tsukasa+Tenma" alt="Typing SVG" /></a>
+    <img width="830" height="230" alt="image" src="https://github.com/user-attachments/assets/57a70499-5e30-4442-b4ba-5538e088f27d" />
 <p align="center"> Thank you very much, @pt-fandom !!!
 <p align="center"> <img width="400" height="82" alt="image" src="https://github.com/user-attachments/assets/ea71f5ea-09e1-40ff-b6ad-785eab79147d" />
 <p align="center"> <img width="1280" height="154" alt="image" src="https://github.com/user-attachments/assets/222634e9-de2d-4141-9207-98496b8dd930" />
