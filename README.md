@@ -7,14 +7,12 @@
   <tr>
     <td align="center">
       miko　ᵒᵘ　kasa　♡
-<p align="center"> he , him　𓏵　isfj 
+<p align="center"> ℒ𖹭𝑣e　𓏵‧　(♡ˊ͈ ꒳ ˋ͈)
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul6zscipkfoeivjfjj6xh2zpiy&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=fff0d1&bar_color_cover=false">
   </a>
 </p>
-<a href="https://soaringpegasus.atabook.org/" style="color:#F7E7D4;">
-  sign tsukasa's ata!
 </a>
   </tr>
 </table>
