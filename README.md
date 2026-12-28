@@ -25,7 +25,7 @@
     <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=3000&pause=1000&color=F7E7D4&center=true&vCenter=true&random=true&width=435&lines=Ponytown's+Tsukasa+Tenma" alt="Typing SVG" /></a>
 <p align="center"> Thank you very much, <small>
   <a href="https://github.com/pt-fandom">pt-fandom</a>
-</small>, <small>
+</small> & <small>
   <a href="https://github.com/pt-everypony">pt-everypony</a>
 </small>  !!!
 <p align="center"> <img width="400" height="82" alt="image" src="https://github.com/user-attachments/assets/ea71f5ea-09e1-40ff-b6ad-785eab79147d" />
