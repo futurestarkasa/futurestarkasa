@@ -23,7 +23,7 @@
 <p align="center"> <img width="1280" height="160" alt="image" src="https://github.com/user-attachments/assets/8377a43f-0940-4fa5-91cf-4cf7989cdb8a" />
 <p align="center">  
     <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=3000&pause=1000&color=F7E7D4&center=true&vCenter=true&random=true&width=435&lines=Ponytown's+Tsukasa+Tenma" alt="Typing SVG" /></a>
-<p align="center"> Thank you very much, <small>
+<p align="center"> thank you soso much, <small>
   <a href="https://github.com/pt-fandom">pt-fandom</a>
 </small>, <small>
   <a href="https://github.com/pt-everypony">pt-everypony</a>
@@ -31,6 +31,6 @@
   <a href="https://github.com/pt-fashion">pt-fashion</a>
 </small> & <small>
   <a href="https://github.com/Bunny-town">bunny-town</a>
-</small>   !!!
+</small>   ^3^!!!
 <p align="center"> <img width="400" height="82" alt="image" src="https://github.com/user-attachments/assets/ea71f5ea-09e1-40ff-b6ad-785eab79147d" />
 <p align="center"> <img width="1280" height="154" alt="image" src="https://github.com/user-attachments/assets/222634e9-de2d-4141-9207-98496b8dd930" />
