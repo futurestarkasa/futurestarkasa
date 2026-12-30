@@ -82,3 +82,4 @@ THANK U SOSO MUCH!! ->  <a href="https://github.com/pt-fandom">pt-fandom</a>
   </a>
   </tr>
 </table>
+<img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/016d14fb-dd86-4a99-9c2b-41ce8eee2bf5" />
