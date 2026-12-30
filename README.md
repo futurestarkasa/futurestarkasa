@@ -61,7 +61,7 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 <td width="10%" align="center" valign="top">
 
 <details>
-<summary>pt awards!</summary>
+<summary>ponytown awards!</summary>
 
 <br>
 
