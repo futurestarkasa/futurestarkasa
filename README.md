@@ -28,16 +28,11 @@
 <details>
 <summary>my intro!</summary>
 
-<b>𝗮bout m𝗲:</b>
+<b>𝗮bout m𝗲:</b> HEYAA!!! u can call me tsukasa, or miko! my 🎂 is on 𝗷𝘂𝗻𝗲 5 (gemini) & im a minor, i use STRICTLY he / him, i fictkin tsukasa and till. 17+ above iwec unless if it's friends/people i interacted with before !!! it is recommended to int first (w2i preferred!) cus im really shy sometimes!!!
 
-HEYAA!!! u can call me tsukasa, or miko! my 🎂 is on 𝗷𝘂𝗻𝗲 5 (gemini) & im a minor, i use STRICTLY he / him, i fictkin tsukasa and till. 17+ above iwec unless if it's friends/people i interacted with before !!! it is recommended to int first (w2i preferred!) cus im really shy sometimes!!!
-
-<b>𝘀ee m𝗲?:</b>
-
-freely c+h plzlz!!! especially cuddling!!! I LOVE LOVE CUDDLES??!!! if i respond late, that means im usually afk / offtab or busy!! but if it's someone that im not familiar with, my replies are most likely to get slow and awkward.... -_-;; BUT I GET COMFORTABLE PRETTY FAST!!
+<b>𝘀ee m𝗲?:</b> freely c+h plzlz!!! especially cuddling!!! I LOVE LOVE CUDDLES??!!! if i respond late, that means im usually afk / offtab or busy!! but if it's someone that im not familiar with, my replies are most likely to get slow and awkward.... -_-;; BUT I GET COMFORTABLE PRETTY FAST!!
 
 <b>𝗯efore you interac𝘁:</b>
-
 basic dni critera, bullying and teasing are my love languages!!! if i make you uncomfortable, please tell me asap!!! i dont wanna make somebody feel uneasy towards me
 
 overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's inappropriate and something that could bother me!! okay bai have fun looking through my git
@@ -54,15 +49,9 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 
 <br>
 
-<b>𝗽t oomf𝘀:</b>
+<b>𝗽t oomf𝘀:</b> ruru <- a big fat bully do not int with them!!! /silly 𓈒 bunz 𓈒 fifi 𓈒 shun 𓈒 ava + other green names!!! ♡
 
-ruru <- a big fat bully do not int with them!!! /silly 𓈒 bunz 𓈒 fifi 𓈒 shun 𓈒 ava + other green names!!! ♡
-
-<br><br>
-
-<b>𝗱iscord oomf𝘀:</b>
-
-shiori 𓈒 shou 𓈒 dokja 𓈒 jean 𓈒 puu 𓈒 cosmo 𓈒 mhyr 𓈒 numi 𓈒 hanna 𓈒 chase 𓈒 wanshi 𓈒 tyr 𓈒 amy 𓈒 seele 𓈒 rem 𓈒 fiore 𓈒 cherie 𓈒 jelo 𓈒 len + more!!! ♡
+<b>𝗱iscord oomf𝘀:</b> shiori 𓈒 shou 𓈒 dokja 𓈒 jean 𓈒 puu 𓈒 cosmo 𓈒 mhyr 𓈒 numi 𓈒 hanna 𓈒 chase 𓈒 wanshi 𓈒 tyr 𓈒 amy 𓈒 seele 𓈒 rem 𓈒 fiore 𓈒 cherie 𓈒 jelo 𓈒 len + more!!! ♡
 
 </details>
 
@@ -85,7 +74,9 @@ THANK U SOSO MUCH!! ->  <a href="https://github.com/pt-fandom">pt-fandom</a>
   <a href="https://github.com/Bunny-town">bunny-town</a>
 </small> & <small>
   <a href="https://github.com/THE-TEMPIST">the-tempist</a>
-</small>  (⁠☆⁠▽⁠☆⁠)
+</small> 
+ponytown's tsukasa tenma 
+(⁠☆⁠▽⁠☆⁠)
 
 </details>
 
