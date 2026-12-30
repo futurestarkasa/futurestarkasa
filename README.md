@@ -16,7 +16,7 @@
 <tr>
 
 <!-- FIRST COLUMN -->
-<td width="34%" align="center" valign="top">
+<td width="10%" align="center" valign="top">
 
 <details>
 <summary>my intro!</summary>
@@ -27,7 +27,7 @@ HEYAA!!! u can call me tsukasa, or miko! my 🎂 is on 𝗷𝘂𝗻𝗲 5 (gemin
 
 <b>𝘀ee m𝗲?:</b>
 
-freely c+h plzlz!!! especially cuddling!!! I LOVE LOVE CUDDLES??!!! moving on!! if i respond late, that means i usually afk / offtab or busy!! but if it's someone that im not familiar with, my replies are most likely to get slow and awkward.... -_-;; BUT I GET COMFORTABLE PRETTY FAST!!
+freely c+h plzlz!!! especially cuddling!!! I LOVE LOVE CUDDLES??!!! if i respond late, that means im usually afk / offtab or busy!! but if it's someone that im not familiar with, my replies are most likely to get slow and awkward.... -_-;; BUT I GET COMFORTABLE PRETTY FAST!!
 
 <b>𝗯efore you interac𝘁:</b>
 
@@ -40,7 +40,7 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 </td>
 
 <!-- SECOND COLUMN -->
-<td width="33%" align="center" valign="top">
+<td width="10%" align="center" valign="top">
 
 <details>
 <summary>my munchkins!</summary>
@@ -62,7 +62,7 @@ shiori 𓈒 shou 𓈒 dokja 𓈒 jean 𓈒 puu 𓈒 cosmo 𓈒 mhyr 𓈒 numi �
 </td>
 
 <!-- THIRD COLUMN -->
-<td width="33%" align="center" valign="top">
+<td width="10%" align="center" valign="top">
 
 <details>
 <summary>pt awards!</summary>
