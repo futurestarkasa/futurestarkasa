@@ -12,9 +12,6 @@
     <p align="center">
   <img src="https://img.shields.io/badge/This_man_is_destined_to_be_a_star!-F7E7D4?style=flat&labelColor=0D1117">
 </p>
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul6zscipkfoeivjfjj6xh2zpiy&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=F7CACA&bar_color_cover=false">
   </a>
 </p>
 </a>
