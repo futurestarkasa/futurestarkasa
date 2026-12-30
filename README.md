@@ -29,8 +29,10 @@
   <a href="https://github.com/pt-everypony">pt-everypony</a>
 </small>, <small>
   <a href="https://github.com/pt-fashion">pt-fashion</a>
-</small> & <small>
+</small>, <small>
   <a href="https://github.com/Bunny-town">bunny-town</a>
+</small> & <small>
+  <a href="https://github.com/THE-TEMPIST">the-tempist</a>
 </small>   ^3^!!!
 <p align="center"> <img width="400" height="82" alt="image" src="https://github.com/user-attachments/assets/ea71f5ea-09e1-40ff-b6ad-785eab79147d" />
 <p align="center"> <img width="1280" height="154" alt="image" src="https://github.com/user-attachments/assets/222634e9-de2d-4141-9207-98496b8dd930" />
