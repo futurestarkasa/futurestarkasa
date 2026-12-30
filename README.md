@@ -89,6 +89,7 @@ ponytown's tsukasa tenma
   </a>
   </tr>
 </table>
+<p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=1000&pause=1100&delay=100&color=FED46B&center=true&vCenter=true&random=true&width=435&lines=This+man+is+destined+to+be+a+star!" alt="Typing SVG" /></a>
 <img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/8be8bd3c-4365-4cd0-af63-623dfe1a3e1f" />
 
 <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/016d14fb-dd86-4a99-9c2b-41ce8eee2bf5" />
