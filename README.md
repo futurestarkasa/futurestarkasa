@@ -1,4 +1,5 @@
 <p align="center"> <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/f6bdba77-04a8-4919-8b11-ad024744aea5" />
+<p align="center"> <img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/fa0d45dc-a052-4318-b702-6e37ac7e21bd" />
 
 
 
@@ -82,4 +83,6 @@ THANK U SOSO MUCH!! ->  <a href="https://github.com/pt-fandom">pt-fandom</a>
   </a>
   </tr>
 </table>
+<img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/8be8bd3c-4365-4cd0-af63-623dfe1a3e1f" />
+
 <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/016d14fb-dd86-4a99-9c2b-41ce8eee2bf5" />
