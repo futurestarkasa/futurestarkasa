@@ -11,10 +11,18 @@
 <p align="center"> ℒ𖹭𝑣e　𓏵‧　(♡ˊ͈ ꒳ ˋ͈)
     <p align="center">
   <img src="https://img.shields.io/badge/This_man_is_destined_to_be_a_star!-F7E7D4?style=flat&labelColor=0D1117">
-</p>
-  </a>
+<div align="center">
+  <details>
+    <summary> about me!</summary>
+      test
 </p>
 </a>
+      <div align="center">
+  <details>
+    <summary> test!</summary>
+      test
+</p>
+  </a>
   </tr>
 </table>
 <p align="center"> <img width="1280" height="160" alt="image" src="https://github.com/user-attachments/assets/8377a43f-0940-4fa5-91cf-4cf7989cdb8a" />
