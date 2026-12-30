@@ -1,10 +1,15 @@
 <p align="center"> <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/f6bdba77-04a8-4919-8b11-ad024744aea5" />
 <p align="center"> <img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/fa0d45dc-a052-4318-b702-6e37ac7e21bd" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=1000&pause=1100&delay=100&color=FED46B&center=true&vCenter=true&random=true&width=435&lines=BEHOLD!+The+World's+Future+Star+has+arrived!;HA+HA+HA%2C+It+is+I%2C+Tsukasa+Tenma!;The+dazzling+star+and+a+soaring+pegasus!" alt="Typing SVG" /></a>
-<p align="center"> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/47345687-fc7a-455c-af32-c3058186f5bc" /> ˚̣  𓈒 <a href="https://soaringpegasus.atabook.org/">sign ata!!</a>ㅤ𓎟　<a href="https://wonderstarkasa.straw.page">strawpage</a>
-<p align="center"> . ⊹ ₊ ݁.　17+ iwec　 𓈒　cuddle freely! <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8c9f5795-9c31-45d7-99b8-410d8daf9d38" />
+   <table align="center" border="1" width="85%" cellpadding="30">
+  <tr>
+    <td align="center">
+      <p align="center"> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/47345687-fc7a-455c-af32-c3058186f5bc" /> ˚̣  𓈒 <a href="https://soaringpegasus.atabook.org/">sign ata!!</a>ㅤ𓎟　<a href="https://wonderstarkasa.straw.page">strawpage</a>
+<p align="center"> . ⊹ ₊ ݁.　17+ iwec 𓈒 cuddle freely! <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8c9f5795-9c31-45d7-99b8-410d8daf9d38" />
 <p align="center"> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/47314591-52da-4d94-8a12-9be598173225" />
  ⁞　 ̣̣✚　<a href="https://discord.com/users/933631499398418462">discord</a>　𓏵ㅤ<a href="https://en.pronouns.page/@tsukastartenma">prns</a>
+  </tr>
+</table>
  <p align="center"> <img width="154" height="15" alt="image" src="https://github.com/user-attachments/assets/e5bd0fae-68e3-46c1-aec4-b3cbd0c86f5b" />
   
 <p align="center"> <img width="498" height="555" alt="image" src="https://github.com/user-attachments/assets/cbbec88b-e389-47ac-a3c7-abc3925fa295" />
