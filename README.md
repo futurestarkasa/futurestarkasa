@@ -10,6 +10,9 @@
  ⁞　 ̣̣✚　<a href="https://discord.com/users/933631499398418462">discord</a>　𓏵ㅤ<a href="https://en.pronouns.page/@tsukastartenma">prns</a>
   </tr>
 </table>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=futurestarkasa&base=8888&color=FED46B&label=%E2%8C%92%E3%80%80%C2%B7%E3%80%80the%20audience%20%21&style=plastic" />
+</p>
  <p align="center"> <img width="154" height="15" alt="image" src="https://github.com/user-attachments/assets/e5bd0fae-68e3-46c1-aec4-b3cbd0c86f5b" />
   
 <p align="center"> <img width="498" height="555" alt="image" src="https://github.com/user-attachments/assets/cbbec88b-e389-47ac-a3c7-abc3925fa295" />
