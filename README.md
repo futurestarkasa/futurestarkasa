@@ -5,9 +5,11 @@
 <p align="center"> . ⊹ ₊ ݁.　17+ iwec　 𓈒　cuddle freely! <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8c9f5795-9c31-45d7-99b8-410d8daf9d38" />
 <p align="center"> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/47314591-52da-4d94-8a12-9be598173225" />
  ⁞　 ̣̣✚　<a href="https://discord.com/users/933631499398418462">discord</a>　𓏵ㅤ<a href="https://en.pronouns.page/@tsukastartenma">prns</a>
+ <p align="center"> <img width="154" height="15" alt="image" src="https://github.com/user-attachments/assets/e5bd0fae-68e3-46c1-aec4-b3cbd0c86f5b" />
+  
 <p align="center"> <img width="498" height="555" alt="image" src="https://github.com/user-attachments/assets/cbbec88b-e389-47ac-a3c7-abc3925fa295" />
 
-
+<p align="center"> <img width="154" height="15" alt="image" src="https://github.com/user-attachments/assets/e5bd0fae-68e3-46c1-aec4-b3cbd0c86f5b" />
 
 <table align="center" width="100%">
 <tr>
