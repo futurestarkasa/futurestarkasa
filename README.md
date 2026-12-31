@@ -1,3 +1,4 @@
+
 <p align="center"> <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/f6bdba77-04a8-4919-8b11-ad024744aea5" />
 <p align="center"> <img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/fa0d45dc-a052-4318-b702-6e37ac7e21bd" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=1000&pause=1100&delay=100&color=FED46B&center=true&vCenter=true&random=true&width=435&lines=BEHOLD!+The+World's+Future+Star+has+arrived!;HA+HA+HA%2C+It+is+I%2C+Tsukasa+Tenma!;The+dazzling+star+and+a+soaring+pegasus!" alt="Typing SVG" /></a>
@@ -26,7 +27,7 @@
 <td width="10%" align="center" valign="top">
 
 <details>
-<summary>my intro!</summary>
+<summary> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/32d3c5db-c444-45ad-99ca-c2a73a3008ca" /> my intro!</summary>
 
 <b>𝗮bout m𝗲:</b> HEYAA!!! u can call me tsukasa, or miko! my 🎂 is on 𝗷𝘂𝗻𝗲 5 (gemini) & im a minor, i use STRICTLY he / him, i fictkin tsukasa and till. 17+ above iwec unless if it's friends/people i interacted with before !!! it is recommended to int first (w2i preferred!) cus im really shy sometimes!!!
 
@@ -45,7 +46,8 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 <td width="10%" align="center" valign="top">
 
 <details>
-<summary>my munchkins!</summary>
+<summary> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/836e143c-b3ca-4361-bc9b-c00af5da158b" />
+ my lovelies!</summary>
 
 <br>
 
@@ -61,7 +63,8 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 <td width="10%" align="center" valign="top">
 
 <details>
-<summary>ponytown awards!</summary>
+<summary> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ff21acca-fbd7-4bc9-aef6-e5638af19ecf" />
+ ponytown awards!</summary>
 
 <br>
 
