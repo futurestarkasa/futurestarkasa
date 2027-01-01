@@ -55,6 +55,9 @@ overall im just a pretty chill guy!!! i really dgaf on what u do unless if it's 
 
 <b>𝗱iscord oomf𝘀:</b> shiori 𓈒 shou 𓈒 dokja 𓈒 jean 𓈒 puu 𓈒 cosmo 𓈒 mhyr 𓈒 numi 𓈒 hanna 𓈒 chase 𓈒 wanshi 𓈒 tyr 𓈒 amy 𓈒 seele 𓈒 rem 𓈒 fiore 𓈒 cherie 𓈒 jelo 𓈒 len + more!!! ♡
 
+<img width="180" height="129" alt="image" src="https://github.com/user-attachments/assets/bf5d0ab8-2502-458f-9903-1a0ace9b873d" />
+me with my kawaii idiots (ruru & fifi)
+
 </details>
 
 </td>
