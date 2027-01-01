@@ -1,5 +1,4 @@
-
-<p align="center"> <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/f6bdba77-04a8-4919-8b11-ad024744aea5" />
+<p align="center"> <img width="1280" height="560" alt="image" src="https://github.com/user-attachments/assets/1c96605f-7745-4b38-b9f0-96ae1fcd2e13" />
 <p align="center"> <img width="640" height="26" alt="image" src="https://github.com/user-attachments/assets/fa0d45dc-a052-4318-b702-6e37ac7e21bd" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&duration=1000&pause=1100&delay=100&color=FED46B&center=true&vCenter=true&random=true&width=435&lines=BEHOLD!+The+World's+Future+Star+has+arrived!;HA+HA+HA%2C+It+is+I%2C+Tsukasa+Tenma!;The+dazzling+star+and+a+soaring+pegasus!" alt="Typing SVG" /></a>
    <table align="center" border="1" width="85%" cellpadding="30">
